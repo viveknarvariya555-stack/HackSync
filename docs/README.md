@@ -1,2 +1,5 @@
 # HackSync Documentation
-This folder contains the project proposal and architecture documents for TNP review.
+
+This folder contains the project proposal and specification documents for TNP review.
+
+- [HackSync Project Proposal (PDF)](./HackSync-Proposal.pdf)
